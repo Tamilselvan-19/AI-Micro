@@ -7,7 +7,7 @@
 ![Spring AI](https://img.shields.io/badge/Spring%20AI-2.0.0-6DB33F?style=for-the-badge)
 ![Kafka](https://img.shields.io/badge/Kafka-Event%20Streaming-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Persistence-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
 
 **An enterprise-style AI agent orchestration platform built with Spring Boot + Spring AI — combining intent-based RAG routing, local embeddings, JWT security, Kafka event streaming, and resilient LLM calls behind a clean REST API.**
 
